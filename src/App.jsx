@@ -16,18 +16,28 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>記帳功能網站</h1>
+          <h1>記帳簿實作</h1>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
         </div>
+        <div>
         <button
           type="button"
           className="counter"
           onClick={() => setCount((count) => count + 1)}
         >
-          Count is {count}
+          Add
         </button>
+        <button
+          type="button"
+          className="counter"
+          onClick={() => setCount((count) => count - 1)}
+        >
+          sub
+        </button>
+        <span>total = {count}</span>
+        </div>
       </section>
 
       <div className="ticks"></div>
